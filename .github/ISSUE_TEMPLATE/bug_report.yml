@@ -45,7 +45,7 @@ body:
     attributes:
       label: Version
       description: Framework, loader, shim, or NuGet package version.
-      placeholder: "PluginManager 1.1.0, HostingShim 1.1.0, ..."
+      placeholder: "PluginManager 2.1.0, HostingShim 2.1.4, ..."
     validations:
       required: true
   - type: textarea

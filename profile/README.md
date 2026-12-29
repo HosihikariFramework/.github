@@ -13,11 +13,11 @@
 
 Loads and manages .NET plugins inside Minecraft Bedrock Dedicated Server (BDS). Also known as 星光框架.
 
-A carrier (LeviLamina, Endstone, or the Linux self-hosted carrier) loads the native HostingShim, which hosts the CLR inside the server process. The managed PluginManager discovers plugins, resolves dependencies, isolates them, and drives their lifecycle. C# and F# loaders compile source at load; RpcLoader runs plugins out of process; the core's built-in loader handles precompiled assemblies.
+A carrier (LeviLamina, Endstone, or the self-hosted carrier on Linux or Windows) loads the native HostingShim, which hosts the CLR inside the server process. The managed PluginManager discovers plugins, resolves dependencies, isolates them, and drives their lifecycle. C# and F# loaders compile source at load; RpcLoader runs plugins out of process; the core's built-in loader handles precompiled assemblies.
 
-**Current release**: Hosihikari.Plugin.Abstractions 1.2.0 · PluginManager v1.3.0 · HostingShim v1.2.3 · C#/F#/RPC Loaders v1.2.0 · Plugin.Build / Testing 1.1.0 · Plugin Templates 1.1.0  
-**Platforms**: Windows x64 (LeviLamina 26.60.6, Endstone 0.11.15, self-hosted BDS 1.21.3) · Linux x64 (Endstone 0.11.15, self-hosted BDS 1.21.3)  
-**Contract**: `api_version` 2 · manifest `manifest_version` 1
+**Current release**: Hosihikari.Plugin.Abstractions 2.0.2 · PluginManager v2.1.0 · HostingShim v2.1.4 · C#/F#/RPC Loaders v2.0.1 · Plugin.Build 1.2.0 / Testing 1.1.0 · Plugin Templates 1.1.0  
+**Platforms**: Windows x64 (LeviLamina 26.60.9+, Endstone 0.11.16+, self-hosted BDS 1.21.3.01) · Linux x64 (Endstone 0.11.16+, self-hosted BDS 1.21.3)  
+**Contract**: `apiVersion` 3 · manifest `schemaVersion` 1
 
 ## Documentation
 
@@ -55,7 +55,7 @@ A plugin package is a directory under `plugins/` whose name matches `name` in it
 In the plugin project directory, add the build package:
 
 ```powershell
-dotnet add package Hosihikari.Plugin.Build --version 1.1.0
+dotnet add package Hosihikari.Plugin.Build --version 1.2.0
 ```
 
 In the test project directory, add the test package:
