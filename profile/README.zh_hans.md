@@ -13,11 +13,11 @@
 
 在 Minecraft 基岩版专用服务器（BDS）里加载并管理 .NET 插件。
 
-载体（LeviLamina、Endstone 或 Linux 自持态）加载原生 HostingShim，Shim 把 CLR 托管进服务器进程；托管核心 PluginManager 负责插件发现、依赖排序、隔离装载与生命周期。C# 与 F# 加载器在装载时编译源码；RpcLoader 在子进程中运行插件；核心内置加载器处理预编译程序集。
+载体（LeviLamina、Endstone 或 Linux / Windows 自持态）加载原生 HostingShim，Shim 把 CLR 托管进服务器进程；托管核心 PluginManager 负责插件发现、依赖排序、隔离装载与生命周期。C# 与 F# 加载器在装载时编译源码；RpcLoader 在子进程中运行插件；核心内置加载器处理预编译程序集。
 
-**当前版本**：Hosihikari.Plugin.Abstractions 1.2.0 · PluginManager v1.3.0 · HostingShim v1.2.3 · C#/F#/RPC 加载器 v1.2.0 · 构建与测试包 1.1.0 · 插件模板 1.1.0  
-**平台**：Windows x64（LeviLamina 26.60.6、Endstone 0.11.15、自持态 BDS 1.21.3）· Linux x64（Endstone 0.11.15、自持态 BDS 1.21.3）  
-**契约**：`api_version` 2 · 清单 `manifest_version` 1
+**当前版本**：Hosihikari.Plugin.Abstractions 2.0.2 · PluginManager v2.1.0 · HostingShim v2.1.4 · C#/F#/RPC 加载器 v2.0.1 · 构建包 1.2.0 / 测试包 1.1.0 · 插件模板 1.1.0  
+**平台**：Windows x64（LeviLamina 26.60.9+、Endstone 0.11.16+、自持态 BDS 1.21.3.01）· Linux x64（Endstone 0.11.16+、自持态 BDS 1.21.3）  
+**契约**：`apiVersion` 3 · 清单 `schemaVersion` 1
 
 ## 文档
 
@@ -55,7 +55,7 @@ dotnet new install Hosihikari.Plugin.Templates::1.1.0
 在插件工程目录添加构建包：
 
 ```powershell
-dotnet add package Hosihikari.Plugin.Build --version 1.1.0
+dotnet add package Hosihikari.Plugin.Build --version 1.2.0
 ```
 
 在测试工程目录添加测试包：
