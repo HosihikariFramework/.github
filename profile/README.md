@@ -16,7 +16,7 @@ Loads and manages .NET plugins inside Minecraft Bedrock Dedicated Server (BDS). 
 A carrier (LeviLamina, Endstone, or the self-hosted carrier on Linux or Windows) loads the native HostingShim, which hosts the CLR inside the server process. The managed PluginManager discovers plugins, resolves dependencies, isolates them, and drives their lifecycle. C# and F# loaders compile source at load; RpcLoader runs plugins out of process; the core's built-in loader handles precompiled assemblies.
 
 **Current release**: Hosihikari.Plugin.Abstractions 2.0.2 · PluginManager v2.1.0 · HostingShim v2.1.4 · C#/F#/RPC Loaders v2.0.1 · Plugin.Build 1.2.0 / Testing 1.1.0 · Plugin Templates 1.1.0  
-**Platforms**: Windows x64 (LeviLamina 26.60.9+, Endstone 0.11.16+, self-hosted BDS 1.21.3.01) · Linux x64 (Endstone 0.11.16+, self-hosted BDS 1.21.3)  
+**Platforms**: Windows x64 (LeviLamina 26.60.14, Endstone 0.11.15, self-hosted BDS 1.21.3.01) · Linux x64 (Endstone 0.11.15, self-hosted BDS 1.21.3)  
 **Contract**: `apiVersion` 3 · manifest `schemaVersion` 1
 
 ## Documentation
